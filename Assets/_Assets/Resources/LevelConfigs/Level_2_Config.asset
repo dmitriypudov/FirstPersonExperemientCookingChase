@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f85d4fbe091e6e409214d27637f6825, type: 3}
+  m_Name: Level_2_Config
+  m_EditorClassIdentifier: 
+  levelName: Level 2
+  levelNumber: 2
+  gamePlayingTimerMax: 150
+  spawnRecipeTimerMax: 3
+  waitingRecipesMax: 3
+  successfulRecipesToWin: 1
+  availableRecipeSOList:
+  - {fileID: 11400000, guid: 45b511091721ed14ea06a0bc2ab79d2f, type: 2}
+  - {fileID: 11400000, guid: 05b8b0977cb2dda42856277303530595, type: 2}
+  - {fileID: 11400000, guid: 04e8f610f60bd0948aa730a1f6c008a3, type: 2}
+  nextLevelConfigSO: {fileID: 11400000, guid: bb4c642be2cb7264c900de38d1f82373, type: 2}
+  kitchenPrefab: {fileID: 7186796023596051550, guid: eb871fb6379b7984dbcf5d697d35806f, type: 3}

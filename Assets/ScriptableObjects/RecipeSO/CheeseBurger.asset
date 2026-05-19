@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c779b1f0496a93c44b7e8ceb035e3938, type: 3}
+  m_Name: CheeseBurger
+  m_EditorClassIdentifier: 
+  kitchenObjectSOList:
+  - {fileID: 11400000, guid: 85a9d42e27a5d394195a636a5b84a582, type: 2}
+  - {fileID: 11400000, guid: 1b1c19024bebb7347bd2118008164726, type: 2}
+  - {fileID: 11400000, guid: 43d35253d80b432449c4a4516cf4984e, type: 2}
+  recipeName: CheeseBurger

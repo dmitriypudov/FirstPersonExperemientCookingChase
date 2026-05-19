@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: e6ce9a09f2d768948819c1c5a6e837c4
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - recipeListSO: {fileID: 11400000, guid: 66f272124bd95a5459f8748cfb8a4e08, type: 2}
+  - boostPrefab: {fileID: 513985576849418123, guid: b55e514b1dd344a408a370673696b868, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

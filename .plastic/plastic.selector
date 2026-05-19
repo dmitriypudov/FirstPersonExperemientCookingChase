@@ -1,0 +1,4 @@
+repository "URP@dmitrijpudov1@cloud"
+  path "/"
+    br "/main"
+    co "/main"
